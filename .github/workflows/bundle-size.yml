@@ -29,7 +29,7 @@ jobs:
       - name: Validate performance SLO contract
         run: npm run check:performance-slo:config
       - name: Comment on PR
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: bundle-size
           message: |
